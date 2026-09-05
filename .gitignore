@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+house_model.joblib
+house_features.joblib
+.ipynb_checkpoints/
+.venv/
+venv/
+house_model.joblib
+house_features.joblib
