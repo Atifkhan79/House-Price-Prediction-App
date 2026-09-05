@@ -67,7 +67,7 @@ python train.py
 uvicorn main:app --reload
 ```
 
-Visit **http://127.0.0.1:8000/** to use the app.
+Visit https://house-price-prediction-app-nf1u.onrender.com  to use the app.
 
 **API Endpoints**
 - `GET /` → Web UI
